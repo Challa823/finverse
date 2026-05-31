@@ -1,0 +1,7 @@
+[
+  {"userId":"user-salaried-001","segment":"Salaried Employee","monthlyIncome":125000,"fixedCost":52000,"emi":18000,"typicalInvestment":15000,"city":"Hyderabad"},
+  {"userId":"user-business-001","segment":"Business User","monthlyIncome":300000,"fixedCost":120000,"emi":40000,"typicalInvestment":60000,"city":"Bengaluru"},
+  {"userId":"user-hni-001","segment":"High Net Worth Individual","monthlyIncome":900000,"fixedCost":250000,"emi":0,"typicalInvestment":250000,"city":"Mumbai"},
+  {"userId":"user-student-001","segment":"Student","monthlyIncome":25000,"fixedCost":18000,"emi":0,"typicalInvestment":1000,"city":"Pune"},
+  {"userId":"user-freelancer-001","segment":"Freelancer","monthlyIncome":95000,"fixedCost":45000,"emi":10000,"typicalInvestment":8000,"city":"Delhi"}
+]

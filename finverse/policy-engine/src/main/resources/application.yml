@@ -1,0 +1,24 @@
+server:
+  port: 8087
+spring:
+  application:
+    name: policy-engine
+  datasource:
+    url: jdbc:postgresql://postgres:5432/finverse
+    username: finverse
+    password: finverse
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    bootstrap-servers: kafka:29092
+    consumer:
+      group-id: policy-engine
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+security:
+  jwt:
+    secret: finverse-jwt-secret-finverse-jwt-secret

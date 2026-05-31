@@ -1,0 +1,1 @@
+package com.finverse.gateway.dto; import jakarta.validation.constraints.NotBlank; import java.util.Map; public record DecisionRequest(@NotBlank String eventType, String correlationId, Map<String,Object> payload) {}

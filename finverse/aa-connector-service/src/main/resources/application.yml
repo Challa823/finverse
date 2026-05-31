@@ -1,0 +1,15 @@
+server:
+  port: 8093
+spring:
+  application:
+    name: aa-connector-service
+  kafka:
+    bootstrap-servers: kafka:29092
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+aa:
+  provider:
+    base-url: http://mock-aa-provider:8092

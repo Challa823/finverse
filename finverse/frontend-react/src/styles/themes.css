@@ -1,0 +1,58 @@
+﻿:root {
+  --fv-bg: radial-gradient(circle at 10% 10%, #f8fbff 0%, #eef5ff 55%, #e7f0ff 100%);
+  --fv-text: #0f172a;
+  --fv-header-bg: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(241,245,249,0.95));
+  --fv-header-border: #cbd5e1;
+  --fv-header-title: #0f172a;
+  --fv-header-subtitle: #1d4ed8;
+  --fv-panel-bg: rgba(255, 255, 255, 0.82);
+  --fv-panel-border: #cbd5e1;
+  --fv-button-bg: #e2e8f0;
+  --fv-button-text: #0f172a;
+  --fv-button-strong-bg: #2563eb;
+  --fv-button-strong-text: #eff6ff;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--fv-bg);
+  color: var(--fv-text);
+}
+
+* { box-sizing: border-box; }
+
+.fv-theme-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  width: 300px;
+  background: var(--fv-panel-bg);
+  border: 1px solid var(--fv-panel-border);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 18px 48px rgba(15, 23, 42, 0.28);
+  z-index: 50;
+  padding: 8px;
+}
+
+.fv-theme-option {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--fv-text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.fv-theme-option:hover {
+  background: rgba(37, 99, 235, 0.12);
+  border-color: rgba(37, 99, 235, 0.25);
+}
+

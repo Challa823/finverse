@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: finverse-config
+  namespace: finverse
+data:
+  KAFKA_BOOTSTRAP: kafka:9092

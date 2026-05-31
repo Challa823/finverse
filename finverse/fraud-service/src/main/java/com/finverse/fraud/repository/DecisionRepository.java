@@ -1,0 +1,1 @@
+package com.finverse.fraud.repository; import com.finverse.fraud.entity.DecisionEntity; import org.springframework.data.jpa.repository.JpaRepository; public interface DecisionRepository extends JpaRepository<DecisionEntity,Long> {}

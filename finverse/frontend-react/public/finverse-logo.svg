@@ -1,0 +1,36 @@
+<svg width="980" height="280" viewBox="0 0 980 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="8" width="964" height="264" rx="24" fill="#FFFFFF"/>
+
+  <g transform="translate(58,38)">
+    <path d="M96 6C60 6 30 36 30 72V84C30 101 18 114 1 116" stroke="#4285F4" stroke-width="8" stroke-linecap="round"/>
+    <path d="M96 6C132 6 162 36 162 72V84C162 101 174 114 191 116" stroke="#A142F4" stroke-width="8" stroke-linecap="round"/>
+    <path d="M96 6V160" stroke="#7E57C2" stroke-width="8" stroke-linecap="round"/>
+    <path d="M1 116C18 118 30 131 30 148V160C30 196 60 226 96 226" stroke="#34A853" stroke-width="8" stroke-linecap="round"/>
+    <path d="M191 116C174 118 162 131 162 148V160C162 196 132 226 96 226" stroke="#EA4335" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="44" cy="66" r="8" fill="#4285F4"/>
+    <circle cx="58" cy="100" r="8" fill="#0F9D58"/>
+    <circle cx="44" cy="134" r="8" fill="#F4B400"/>
+    <circle cx="148" cy="66" r="8" fill="#A142F4"/>
+    <circle cx="134" cy="100" r="8" fill="#EA4335"/>
+    <circle cx="148" cy="134" r="8" fill="#FBBC05"/>
+    <path d="M74 90L62 102L74 114" stroke="#4285F4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M118 90L130 102L118 114" stroke="#A142F4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(300,60)">
+    <text x="0" y="122" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="108" font-weight="800" letter-spacing="5">FINVERSE</text>
+    <rect x="0" y="142" width="560" height="10" rx="5" fill="url(#vibgyor)"/>
+  </g>
+
+  <defs>
+    <linearGradient id="vibgyor" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EA4335"/>
+      <stop offset="0.17" stop-color="#FBBC05"/>
+      <stop offset="0.34" stop-color="#34A853"/>
+      <stop offset="0.51" stop-color="#4285F4"/>
+      <stop offset="0.68" stop-color="#7E57C2"/>
+      <stop offset="0.84" stop-color="#A142F4"/>
+      <stop offset="1" stop-color="#EA4335"/>
+    </linearGradient>
+  </defs>
+</svg>
